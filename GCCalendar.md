@@ -12,5 +12,5 @@
 ### Generating Documentation
 
 ```
-jazzy -c -a 'Gray Campbell' -u 'https://github.com/graycampbell' -g 'https://github.com/graycampbell/GCCalendar' -m 'GCCalendar' -x -project,GCCalendar.xcodeproj --skip-undocumented --hide-documentation-coverage
+jazzy -a 'Gray Campbell' -u 'https://github.com/graycampbell' -g 'https://github.com/graycampbell/GCCalendar' -m 'GCCalendar' -x -project,GCCalendar.xcodeproj --skip-undocumented --hide-documentation-coverage
 ```
